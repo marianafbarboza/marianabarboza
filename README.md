@@ -60,4 +60,4 @@ Busco oportunidades como Analista de Dados, onde eu possa:
 ---
 
 ## 📫 Contato
-- LinkedIn: linkedin.com/in/marianaf-barboza
+- [LinkedIn](linkedin.com/in/marianaf-barboza)
